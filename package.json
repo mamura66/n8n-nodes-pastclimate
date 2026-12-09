@@ -17,7 +17,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/mamura66/n8n-nodes-pastclimate.git"
+    "url": "git+https://github.com/mamura66/n8n-nodes-pastclimate.git"
   },
   "main": "dist/nodes/PastClimate/PastClimate.node.js",
   "scripts": {
