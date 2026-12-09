@@ -1,0 +1,14 @@
+<svg width="512" height="512" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="PastClimate">
+  <defs>
+    <clipPath id="brand-clip"><circle cx="24" cy="24" r="21"/></clipPath>
+    <linearGradient id="brand-g" x1="0" y1="6" x2="0" y2="42" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#38bdf8"/><stop offset="0.55" stop-color="#0070f3"/><stop offset="1" stop-color="#0761d1"/>
+    </linearGradient>
+  </defs>
+  <circle cx="24" cy="24" r="21" fill="url(#brand-g)"/>
+  <g clip-path="url(#brand-clip)" stroke="#ffffff" stroke-opacity="0.9" stroke-width="1.6" fill="none" stroke-linecap="round">
+    <path d="M1 17 Q24 11 47 17"/><path d="M1 24 Q24 18 47 24"/>
+    <path d="M1 31 Q24 25 47 31"/><path d="M1 38 Q24 32 47 38"/>
+  </g>
+  <ellipse cx="24" cy="24" rx="9" ry="21" stroke="#ffffff" stroke-opacity="0.55" stroke-width="1.4" fill="none" clip-path="url(#brand-clip)"/>
+</svg>

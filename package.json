@@ -1,0 +1,44 @@
+{
+  "name": "n8n-nodes-pastclimate",
+  "version": "0.1.0",
+  "description": "n8n community node for PastClimate historical weather, 30-year normals, spray windows, solar/wind variability, insurance exceedance, and logistics risk.",
+  "keywords": [
+    "n8n-community-node-package",
+    "weather",
+    "climate",
+    "historical-weather",
+    "pastclimate"
+  ],
+  "license": "MIT",
+  "homepage": "https://developer.pastclimate.com/api/connectors/",
+  "author": {
+    "name": "PastClimate",
+    "email": "hello@pastclimate.com"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/mamura66/n8n-nodes-pastclimate.git"
+  },
+  "main": "dist/nodes/PastClimate/PastClimate.node.js",
+  "scripts": {
+    "build": "tsc && cp nodes/PastClimate/pastclimate.svg dist/nodes/PastClimate/pastclimate.svg",
+    "prepublishOnly": "npm run build"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "n8n": {
+    "n8nNodesApiVersion": 1,
+    "credentials": [
+      "dist/credentials/PastClimateApi.credentials.js"
+    ],
+    "nodes": [
+      "dist/nodes/PastClimate/PastClimate.node.js"
+    ]
+  },
+  "devDependencies": {
+    "typescript": "^5.7.0"
+  }
+}
